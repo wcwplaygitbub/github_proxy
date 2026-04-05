@@ -1,0 +1,7 @@
+services:
+  github-proxy:
+    build: .
+    container_name: github-proxy
+    ports:
+      - "12345:12345"
+    restart: unless-stopped
